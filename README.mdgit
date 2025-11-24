@@ -1,0 +1,1 @@
+# p5 initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/103606/p5.gitgit push -u origin main
